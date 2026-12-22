@@ -7,6 +7,7 @@ If you have any suggestions or corrections, especially if I miscategorized somet
 * [TSPLIB](http://elib.zib.de/pub/mp-testdata/tsp/tsplib/tsplib.html)
 * [National Traveling Salesman Problems](http://www.math.uwaterloo.ca/tsp/world/countries.html)
 * [VLSI Data Sets](http://www.math.uwaterloo.ca/tsp/vlsi/): Collection of 102 TSP instances
+* [Night Routes](https://solveovernight.org/bench): 96 synthetic Manhattan TSP instances with 8, 10 or 12 stops, exact tour lengths and a Python checker.
 
 ## (Vehicle) Routing Problems
 * [Vehicle Routing Problem](http://www.bernabe.dorronsoro.es/vrp)
